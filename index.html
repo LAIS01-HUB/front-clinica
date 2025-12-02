@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Clínica Vida+</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Clínica Vida+</h1>
+    <nav>
+      <ul>
+        <li><a href="#consultas">Consultas</a></li>
+        <li><a href="#relatorios">Relatórios</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="consultas">
+    <h2>Consultas Registradas</h2>
+    <input type="text" id="buscaEspecialidade" placeholder="Buscar por especialidade...">
+    <button onclick="buscar()">Buscar</button>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Paciente</th>
+          <th>Médico</th>
+          <th>Especialidade</th>
+          <th>Data</th>
+          <th>Hora</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="listaConsultas">
+      </tbody>
+    </table>
+  </section>
+
+  <section id="relatorios">
+    <h2>Relatórios</h2>
+    <div class="card">
+      <p><strong>Total de Consultas:</strong> <span id="totalConsultas"></span></p>
+    </div>
+    <div class="card">
+      <p><strong>Total por Status:</strong></p>
+      <ul id="totalStatus"></ul>
+    </div>
+    <div class="card">
+      <p><strong>Total por Especialidade:</strong></p>
+      <ul id="totalEspecialidade"></ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Clínica Vida+ | Sistema de Consultas Médicas</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
